@@ -9,15 +9,59 @@
 </head>
 <body>
 
-    <header>
+    <header class="header">
+      
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top navigation">
+  <a class="navbar-brand" href="index.html">PORTFOLIO</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarOffcanvasLg" aria-controls="navbarOffcanvasLg" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="navbarOffcanvasLg" aria-labelledby="navbarOffcanvasLgLabel">
+    
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3  nav2">
+            <form class="d-flex mt-3 search1" role="search">
+             <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          
+            </form>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="projets.html">Projets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        
+      </div>
 
 
-        <nav>
 
-
-        </nav>
-
+  </div>
+</nav>
     </header>
+   
      
     <main>
   
@@ -33,7 +77,93 @@
             
         </section>
 
-        
+        <h6>
+    # La structure d'un site web et le rôle des différentes technologies informatiques
+
+## Introduction
+
+Aujourd'hui, les sites web occupent une place essentielle dans notre vie quotidienne. Nous les utilisons pour communiquer, apprendre, travailler, faire des achats, regarder des vidéos ou rechercher des informations. Qu'il s'agisse d'un site de commerce électronique, d'un réseau social, d'un site éducatif ou d'un site personnel, chaque page web possède une structure qui permet de présenter les informations de manière claire et organisée.
+
+La création d'un site web repose principalement sur trois technologies : le HTML, le CSS et le JavaScript. Ces langages permettent respectivement de construire la structure d'une page, de modifier son apparence et d'ajouter des fonctionnalités interactives. Pour comprendre le fonctionnement d'un site web, il est donc important de connaître ses différentes parties ainsi que le rôle de chacune d'elles.
+
+## I. La structure générale d'un site web
+
+Un site web est généralement composé de plusieurs éléments organisés les uns par rapport aux autres. Ces éléments permettent aux visiteurs de naviguer facilement et de trouver rapidement les informations qu'ils recherchent.
+
+La première partie est appelée le **header**, ou en-tête. Elle se trouve généralement en haut de la page. Elle contient souvent le logo du site, son nom, une image ou une courte présentation. L'en-tête permet aux visiteurs d'identifier immédiatement le site sur lequel ils se trouvent. Dans certains cas, il peut également contenir une barre de recherche ou des informations importantes.
+
+Juste après l'en-tête, on retrouve souvent le **nav**, qui représente la barre de navigation. Son rôle est de permettre aux utilisateurs de se déplacer entre les différentes pages du site. Elle peut contenir des liens comme « Accueil », « À propos », « Services », « Produits » ou « Contact ». Une navigation bien organisée améliore considérablement l'expérience des visiteurs.
+
+La partie principale d'une page web est appelée **main**. Elle contient les informations les plus importantes de la page. Par exemple, sur un site éducatif, cette partie peut présenter des cours, des exercices ou des documents. Sur un site commercial, elle peut afficher des produits, leurs prix et leurs descriptions.
+
+Enfin, la plupart des sites possèdent un **footer**, ou pied de page. Il se situe généralement en bas de la page. On y trouve souvent les coordonnées de l'entreprise, les liens vers les réseaux sociaux, les conditions d'utilisation, les mentions légales et les informations relatives aux droits d'auteur.
+
+## II. Les différentes parties du contenu principal
+
+À l'intérieur de la partie principale, plusieurs éléments permettent d'organiser le contenu.
+
+La première est la **section**, appelée section en français. Elle permet de regrouper des informations qui appartiennent à un même thème. Par exemple, une page d'accueil peut contenir une section de présentation, une section consacrée aux services proposés et une autre section présentant les témoignages des clients.
+
+L'élément **article** est utilisé pour représenter un contenu qui peut être considéré comme indépendant. Il peut s'agir d'un article de blog, d'une actualité, d'une publication ou d'une présentation détaillée d'un sujet. Un article possède généralement un titre, un texte et parfois des images ou des vidéos.
+
+On peut également utiliser l'élément **aside**, qui représente un contenu secondaire. Il peut contenir des informations complémentaires, des liens vers d'autres pages, des recommandations ou des publicités. Cet élément n'est pas nécessaire sur tous les sites, mais il peut être utile pour enrichir une page sans interrompre son contenu principal.
+
+Une autre partie importante est le **hero**, qui désigne souvent la grande zone située au début d'une page d'accueil. Cette zone attire l'attention du visiteur grâce à un titre important, une image, une description et parfois un bouton. Son objectif est de présenter rapidement le site et d'encourager l'utilisateur à découvrir davantage de contenu.
+
+Les sites web modernes utilisent également des cartes, appelées **cards**. Une carte est un petit bloc qui présente une information de manière organisée. Elle peut contenir une image, un titre, une description et un bouton. Les cartes sont très utilisées dans les sites de vente, les portfolios et les plateformes éducatives.
+
+## III. Le HTML : construire la structure d'une page web
+
+Le HTML, qui signifie *HyperText Markup Language*, est le langage utilisé pour créer la structure d'une page web. Il permet de définir les différents éléments qui composent le contenu.
+
+Grâce au HTML, le développeur peut ajouter des titres, des paragraphes, des images, des liens, des listes, des tableaux et des formulaires. Il peut également organiser la page en utilisant des éléments comme header, nav, main, section, article et footer.
+
+Par exemple, pour créer un titre, on utilise la balise `<h1>`. Pour écrire un paragraphe, on utilise la balise `<p>`. Pour insérer une image, on utilise la balise `<img>`, tandis que la balise `<a>` permet de créer un lien vers une autre page.
+
+Le HTML constitue donc la base de tout site web. Sans lui, il serait difficile d'organiser correctement les informations et de donner une structure compréhensible à une page.
+
+## IV. Le CSS : améliorer l'apparence du site
+
+Le CSS, qui signifie *Cascading Style Sheets*, est un langage utilisé pour modifier l'apparence d'une page web. Il permet de rendre un site plus agréable, plus moderne et plus facile à utiliser.
+
+Avec le CSS, le développeur peut modifier les couleurs, les polices de caractères, les dimensions des éléments, les marges, les espacements et les arrière-plans. Il peut également organiser les éléments sur la page grâce à des techniques comme Flexbox et CSS Grid.
+
+Le CSS permet aussi de créer des animations et des effets visuels. Par exemple, lorsqu'un utilisateur passe sa souris sur un bouton, celui-ci peut changer de couleur ou de taille. Ces effets rendent le site plus dynamique.
+
+Une autre fonction importante du CSS est la conception responsive. Elle permet à un site web de s'adapter à différentes tailles d'écran, notamment les ordinateurs, les tablettes et les smartphones. Aujourd'hui, cette adaptation est indispensable, car de nombreux utilisateurs naviguent sur Internet depuis leur téléphone portable.
+
+## V. Le JavaScript : rendre le site interactif
+
+Le JavaScript est un langage de programmation qui permet d'ajouter des fonctionnalités interactives à un site web. Contrairement au HTML, qui définit la structure, et au CSS, qui définit l'apparence, le JavaScript permet de modifier le comportement de la page.
+
+Par exemple, il peut permettre d'ouvrir un menu lorsque l'utilisateur clique sur un bouton, de vérifier les informations saisies dans un formulaire, d'afficher une fenêtre de notification ou de modifier le contenu d'une page sans la recharger entièrement.
+
+Le JavaScript est également utilisé pour créer des applications web plus avancées, comme des plateformes de discussion, des jeux en ligne ou des outils de gestion.
+
+Grâce à cette technologie, les sites web ne sont plus simplement des pages contenant du texte et des images. Ils deviennent de véritables applications capables de répondre aux actions des utilisateurs.
+
+## VI. Les étapes de création d'un site web
+
+La création d'un site web commence généralement par une phase de réflexion et de planification. Le développeur doit déterminer l'objectif du site, son public et les informations qu'il souhaite présenter.
+
+Ensuite, il réalise une maquette afin de définir l'organisation des différentes parties. Cette maquette peut être dessinée sur papier ou réalisée à l'aide d'un logiciel de conception.
+
+La troisième étape consiste à créer la structure HTML. Le développeur ajoute les différents éléments de la page et organise le contenu.
+
+Puis, il utilise le CSS pour améliorer l'apparence du site. Il choisit les couleurs, les polices, les dimensions et la disposition des éléments.
+
+Si le site nécessite des fonctionnalités interactives, il ajoute du JavaScript. Il peut ensuite tester le fonctionnement des boutons, des menus et des formulaires.
+
+Enfin, le site doit être vérifié sur différents appareils et navigateurs. Cette étape permet de corriger les erreurs et de s'assurer que les visiteurs peuvent utiliser le site correctement.
+
+## Conclusion
+
+En conclusion, la création d'un site web repose sur une organisation précise et sur l'utilisation de plusieurs technologies complémentaires. Les différentes parties d'une page, comme le header, le nav, le main, les sections, les articles et le footer, permettent de structurer les informations et de faciliter la navigation.
+
+Le HTML construit la structure du site, le CSS améliore son apparence et le JavaScript ajoute des fonctionnalités interactives. Ensemble, ces trois technologies permettent de créer des sites web modernes, accessibles et adaptés aux besoins des utilisateurs.
+
+Apprendre à maîtriser ces technologies constitue une première étape importante pour toute personne souhaitant se lancer dans le développement web. Avec de la pratique, il devient possible de créer ses propres projets, de concevoir des sites professionnels et de développer des applications web de plus en plus complexes.
+</h6>
 
 
     </main>
@@ -51,10 +181,7 @@
 
     </footer>
 
-    
-    <a href="index.html" class="btn btn-primary">Accueil</a>
-    <a href="projets.html" class="btn btn-primary">Projet</a>
-    <a href="contact.html" class="btn btn-primary">Contact</a>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>

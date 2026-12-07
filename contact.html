@@ -11,10 +11,10 @@
 <body>
 
      <header class="header">
-        HEADER
+        
 
         <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top navigation">
-  <a class="navbar-brand" href="index.html">PORTFOLIO</a>
+  <a class="navbar-brand" href="index.html">PORTFOLIO </a>
   <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarOffcanvasLg" aria-controls="navbarOffcanvasLg" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
   </button>
@@ -27,32 +27,20 @@
       <div class="offcanvas-body">
         
         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3  nav2">
-            <form class="d-flex mt-3 search1" role="search">
+            <!-- <form class="d-flex mt-3 search1" role="search">
              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
           
-            </form>
+            </form> -->
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+            <a class="nav-link active navi3" aria-current="page" href="index.html">Accueil</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="projets.html">Projets</a>
+            <a class="nav-link navi3" href="projets.html">Projets</a>
           </li>
            <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contact</a>
+            <a class="nav-link navi3" href="contact.html">Contact</a>
           </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Dropdown
-            </a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Action</a></li>
-              <li><a class="dropdown-item" href="#">Another action</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item" href="#">Something else here</a></li>
-            </ul>
-          </li>
+          
         </ul>
         
       </div>
@@ -69,29 +57,24 @@
 
 <main>
 
-    <form>
-  <fieldset disabled>
-    <legend>Disabled fieldset example</legend>
-    <div class="mb-3">
-      <label for="disabledTextInput" class="form-label">Disabled input</label>
-      <input type="text" id="disabledTextInput" class="form-control" placeholder="Disabled input">
-    </div>
-    <div class="mb-3">
-      <label for="disabledSelect" class="form-label">Disabled select menu</label>
-      <select id="disabledSelect" class="form-select">
-        <option>Disabled select</option>
-      </select>
-    </div>
-    <div class="mb-3">
-      <div class="form-check">
-        <input class="form-check-input" type="checkbox" id="disabledFieldsetCheck" disabled>
-        <label class="form-check-label" for="disabledFieldsetCheck">
-          Can’t check this
-        </label>
-      </div>
-    </div>
-    <button type="submit" class="btn btn-primary">Submit</button>
-  </fieldset>
+    <div class="inscrire">  <a href="index.html" class="btn">S'inscrire</a> </div>
+ 
+   <form class="formulaire">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Adresse email</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">Votre adresse email ne sera jamais partagée avec qui que ce soit.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Mot de passe</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Me souvenir de moi</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Soumettre</button>
+  
 </form>
 </main>
 

@@ -59,6 +59,7 @@ body::before {
 
 }
 
+
 /* barre avec recherche , acceuil , et contact */
 .nav2{
     /* display: flex !important; */
@@ -67,6 +68,7 @@ body::before {
     /* border:2px solid var(--secondary-color) !important; */
     margin:1px !important;
     white-space: nowrap !important ;
+    /* left: 700px !important; */
     
 }
 
@@ -111,6 +113,15 @@ body::before {
     
 }
 
+.icon1{
+    color:var(--light-color) !important;
+    background-color: var(--light-color) !important;
+
+    font-size: 20px !important;
+    border-radius: 5px !important;
+
+}
+
 .navi3{
     color:var(--light-color) !important;
    
@@ -140,7 +151,7 @@ body::before {
 
 
 }
-
+ 
 .inscrire{
   
    
@@ -161,19 +172,329 @@ margin-right: 330px !important;
 
 
 }
+
+.off1{
+    background-color: rgba(12, 12, 12, 1) !important;
+    /* filter:blur(1px) !important; */
+    opacity: 1 !important;
+   padding: 10px!important;
+   display: flex !important;
+   justify-content: space-between !important;
+   align-items: right !important;
+   /* gap: 10px !important; */
+   
+
+}
+
+
+
+
+.ha5{
+    color: var(--light-color) !important;
+  
+}
+
+
+
+
 /* Tablette */
 
 @media (max-width: 992px) {
     .navbar-brand {
         font-size: 35px !important;
     }
+
+    
+.close{
+    left: 1% !important;
+   
 }
 
+    .formulaire{
+    border:black 2px solid !important;
+    margin: 30px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 30px;
+    border-radius: 21px;
+    position: relative  !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background-color: rgba(192, 187, 187, 0.6) !important;
+    color: rgb(0, 0, 0) !important;
+    font-size: 22px !important;
+    /* width: 100px !important; */
+
+
+}
+
+.close{
+  color:var(--danger-color);
+    font-size: bold !important;
+    border:red 2px solid !important;
+    background-color: var(--danger-color) !important;
+    border-radius: 50px !important;
+    position: relative !important;
+    /* margin-top: 10px !important; */
+    margin-right: 1px !important;
+
+}
+
+.offcanvas-header{
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+}
+
+
+.inscrire{
+  
+   
+padding: 10px !important;
+display: flex !important;
+
+/* align-items: right !important; */
+justify-content: right !important;
+margin-right: 30px !important;
+margin-top: 200px !important;
+
+
+
+}
+
+
+
+.main{
+
+ margin-top: 200px !important;
+
+}
+
+
+
+}
+/* tablette grand format  */
+@media (max-width: 1192px) {
+    .navbar-brand {
+        font-size: 35px !important;
+    }
+
+    
+.close{
+    left: 1% !important;
+   
+}
+
+    .formulaire{
+    border:black 2px solid !important;
+    margin: 30px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 30px;
+    border-radius: 21px;
+    position: relative  !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background-color: rgba(192, 187, 187, 0.6) !important;
+    color: rgb(0, 0, 0) !important;
+    font-size: 22px !important;
+    /* width: 100px !important; */
+
+
+}
+
+.btn-close{
+  color:var(--danger-color);
+    font-size: bold !important;
+    border:red 2px solid !important;
+    background-color: var(--danger-color) !important;
+    border-radius: 50px !important;
+    position: relative !important;
+    /* margin-top: 10px !important; */
+    margin-right: 1px !important;
+
+}
+
+/* .offcanvas-header{
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+} */
+
+
+.inscrire{
+  
+   
+padding: 10px !important;
+display: flex !important;
+
+/* align-items: right !important; */
+justify-content: right !important;
+margin-right: 30px !important;
+margin-top: 200px !important;
+
+
+
+}
+
+
+
+.main{
+
+ margin-top: 200px !important;
+
+}
+
+
+
+}
 /* Téléphone */
 
 @media (max-width: 576px) {
     .navbar-brand {
         font-size: 25px !important;
     }
+
+    
+.close{
+    left: 1% !important;
+   
+}
+    .main{
+
+    margin-top: 200px !important;
+    margin-bottom: 200px !important;
+    }
+
+    .formulaire{
+    border:black 2px solid !important;
+    margin: 30px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 30px;
+    border-radius: 21px;
+    position: relative  !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background-color: rgba(192, 187, 187, 0.6) !important;
+    color: rgb(0, 0, 0) !important;
+    font-size: 22px !important;
+
+
+}
+
+.navigation{
+    /* background-color:white !important; */
+   background: rgba(250, 250, 250, 0) !important;
+    /* filter:blur(1px) !important; */
+    opacity: 0.6 !important;
+   padding: 10px!important;
+
+   display: flex !important;
+   justify-content: space-between !important;
+   align-items: center !important;
+   gap: 10px !important;
+
+
+    /* background-color: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2); */
+
+
+}
+
+.btn-close{
+  color:var(--danger-color);
+    font-size: bold !important;
+    border:red 2px solid !important;
+    background-color: var(--danger-color) !important;
+    border-radius: 50px !important;
+    position: relative !important;
+    /* margin-top: 10px !important; */
+    margin-right: 1px !important;
+
+}
+
+.offcanvas-header{
+    display: flex !important;
+    justify-content: space-around !important;
+    gap: 1px !important;
+}
+
+
+.icon1{
+    color:var(--light-color) !important;
+    background-color: var(--light-color) !important;
+
+    margin: 10px !important;
+    
+
+    font-size: 20px !important;
+    border-radius: 5px !important;
+   
+
+}
+
+
+    .inscrire{
+  
+   
+padding: 10px !important;
+display: flex !important;
+
+/* align-items: right !important; */
+justify-content: right !important;
+margin-right: 30px !important;
+margin-top: 200px !important;
+
+
+
+}
+
+
+/* le mot portfolio seuleemnt  */
+.navbar-brand{
+    color:var(--light-color) !important;
+    /* border: 2px solid var(--light-color) !important; */
+    font-size:  clamp(2rem, 3vw, 3.5rem)!important;
+    font-weight:   bold !important;
+    font-family: 'Anton', 'Arial', sans-serif !important;
+    text-decoration: none !important;
+    padding: 0 !important;
+    margin-top: 29px !important;
+    padding-bottom: 10px !important;
+}
+
+
+.inscrire .btn{
+
+    color: var(--light-color) !important;
+
+
+}
+
+.close{
+  color:var(--danger-color);
+    font-size: bold !important;
+    border:red 2px solid !important;
+    background-color: var(--danger-color) !important;
+    border-radius: 50px !important;
+    position: relative !important;
+    margin-top: 10px !important;
+    margin-right: 1px !important;
+ 
+}
+
+.offcanvas-header{
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+}
+
+
+
 }
 

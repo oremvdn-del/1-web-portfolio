@@ -194,6 +194,10 @@ margin-right: 330px !important;
   
 }
 
+.btnsub{
+    display: flex !important;
+    justify-content: center !important;
+}
 
 
 
